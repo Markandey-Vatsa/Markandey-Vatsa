@@ -1,7 +1,11 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:8957E5&height=120&section=header" width="100%" alt=""/>
+
 <h1 align="center">Hi, I'm Markandey Vatsa 👋</h1>
 
 <p align="center">
-  <b>Java Backend Developer</b> · Spring Boot · Microservices · AI Integration
+  <a href="https://github.com/Markandey-Vatsa">
+    <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&height=40&lines=Java+Backend+Developer;Spring+Boot+%26+Microservices;Event-Driven+Systems+with+Kafka;AI+Integration+with+Spring+AI+%26+RAG"/>
+  </a>
 </p>
 
 <p align="center">
@@ -38,30 +42,18 @@ I build backend systems in **Java and Spring Boot**: event-driven microservices 
 
 ## 📊 GitHub Stats
 
-[//]: # (<p align="center">)
-
-[//]: # (  <picture>)
-
-[//]: # (    <source media="&#40;prefers-color-scheme: dark&#41;" srcset="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true">)
-
-[//]: # (    <img alt="Markandey's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" height="165"/>)
-
-[//]: # (  </picture>)
-
-[//]: # (  <picture>)
-
-[//]: # (    <source media="&#40;prefers-color-scheme: dark&#41;" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true">)
-
-[//]: # (    <img alt="Markandey's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&langs_count=6&theme=default&hide_border=true" height="165"/>)
-
-[//]: # (  </picture>)
-
-[//]: # (</p>)
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Markandey-Vatsa&theme=tokyonight&hide_border=true">
     <img alt="Markandey's contribution streak" src="https://streak-stats.demolab.com?user=Markandey-Vatsa&theme=default&hide_border=true" width="70%"/>
+  </picture>
+</p>
+
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Markandey-Vatsa/Markandey-Vatsa/output/github-snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Markandey-Vatsa/Markandey-Vatsa/output/github-snake.svg" width="100%"/>
   </picture>
 </p>
 
@@ -75,3 +67,5 @@ I'm looking for a backend role where I can work on scalable systems and AI-power
 - 📧 [vatsamarkandeya@gmail.com](mailto:vatsamarkandeya@gmail.com)
 
 <p align="center"><i>Building. Learning. Improving.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:8957E5&height=100&section=footer" width="100%" alt=""/>
