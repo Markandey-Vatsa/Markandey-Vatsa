@@ -57,14 +57,13 @@ I build backend systems in **Java and Spring Boot**: event-driven microservices 
   </picture>
 </p>
 
-<h2 align="center">📈 3D Contribution Graph</h2>
+<h2 align="center">📈 Code. Commit. Repeat.</h2>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg"
+  <img src="./profile-3d-contrib/profile-night-view.svg"
        alt="3D GitHub Contribution Graph"
        width="100%"/>
 </p>
-
 ---
 
 ## 📫 Let's Connect
