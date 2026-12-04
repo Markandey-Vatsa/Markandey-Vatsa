@@ -1,104 +1,60 @@
-# Hey, I'm Markandey Vatsa 👋
+<h1 align="center">Hi, I'm Markandey Vatsa 👋</h1>
 
-### Java Backend Developer | Spring Boot | Microservices | AI Integration
+<p align="center">
+  <b>Java Backend Developer</b> · Spring Boot · Microservices · AI Integration
+</p>
 
-I'm a 2026 Computer Science graduate passionate about building scalable backend applications and integrating AI into real-world solutions.
+<p align="center">
+  <a href="https://www.linkedin.com/in/markandey-vatsa-aa114224a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:vatsamarkandeya@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <!-- TODO: add your resume / portfolio link, e.g.
+  <a href="YOUR_RESUME_LINK"><img alt="Resume" src="https://img.shields.io/badge/Resume-View-181717?style=for-the-badge&logo=readme&logoColor=white"/></a>
+  -->
+</p>
 
-I enjoy working with Java and the Spring ecosystem, designing REST APIs, building microservices, and exploring how LLMs and RAG can make applications smarter.
+---
 
-- 🔭 Working on backend systems and AI-powered applications.
-- 🌱 Exploring advanced Java, Spring Boot, System Design and LLM integration.
-- 💡 Interested in Microservices, Distributed Systems and Backend Architecture.
-- 🎯 Focused on writing clean, maintainable and scalable code.
+I build backend systems in **Java and Spring Boot**: event-driven microservices with **Kafka**, and LLM-powered features with **Spring AI**. 2026 Computer Science graduate.
+
+🟢 **Open to Backend / SDE roles** (Java, Spring Boot)
+
+- 🔭 **Currently building:** AI-powered backend features on top of e-commerce microservices
+- 🌱 **Learning:** advanced Java, system design, distributed systems
+- 🎯 **I care about:** clean, maintainable, scalable code
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend Development
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-### AI & Integration
-![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-7B42BC?style=for-the-badge)
-
-### Databases & Messaging
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-### Cloud & Development Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+| | |
+|---|---|
+| **Languages & Frameworks** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) |
+| **AI** | ![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) |
+| **Data & Messaging** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GitHub Stats
 
-### 🛒 E-Commerce Microservices
-A distributed e-commerce backend built using Spring Boot and microservices architecture.
-
-- Independent Authentication, Product, Order, Payment and Delivery services.
-- JWT-based authentication and authorization.
-- Kafka-based event-driven communication.
-- Stock reservation and order lifecycle management.
-- Docker and Docker Compose for containerization.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Markandey-Vatsa/E-Commerce-Microservices)
-
-### 🤖 AI-Powered E-Commerce Chatbot
-An intelligent chatbot integrating LLM capabilities into an e-commerce backend.
-
-- Built using Java, Spring Boot and Spring AI.
-- Integrated LLMs using Groq.
-- Implemented product discovery using MySQL Full-Text Search.
-- Explored Retrieval-Augmented Generation (RAG).
-- Implemented conversational memory for contextual interactions.
-
-### 🔍 CodeAtlas
-A Java repository analysis tool designed to understand and analyze Java codebases.
-
-- Repository cloning using JGit.
-- Java source file discovery.
-- Code parsing using JavaParser.
-- Java symbol resolution using JavaSymbolSolver.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
+    <img alt="Markandey's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&hide_border=true&rank_icon=github" height="165"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&theme=tokyonight&hide_border=true">
+    <img alt="Markandey's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&hide_border=true" height="165"/>
+  </picture>
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 📫 Let's Connect
 
-<div align="center">
+I'm looking for a backend role where I can work on scalable systems and AI-powered features. If that sounds like your team, reach out:
 
-<img src="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+- 💼 [LinkedIn](https://www.linkedin.com/in/markandey-vatsa-aa114224a/)
+- 📧 [vatsamarkandeya@gmail.com](mailto:vatsamarkandeya@gmail.com)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=Markandey-Vatsa&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markandey-vatsa-aa114224a/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vatsamarkandeya@gmail.com)
-
----
-
-<div align="center">
-
-### 💻 Building. Learning. Improving.
-
-*Thanks for visiting my profile!*
-
-</div>
+<p align="center"><i>Building. Learning. Improving.</i></p>
