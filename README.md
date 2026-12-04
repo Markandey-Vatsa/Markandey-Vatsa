@@ -38,16 +38,25 @@ I build backend systems in **Java and Spring Boot**: event-driven microservices 
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true">
-    <img alt="Markandey's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" height="165"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true">
-    <img alt="Markandey's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&langs_count=6&theme=default&hide_border=true" height="165"/>
-  </picture>
-</p>
+[//]: # (<p align="center">)
+
+[//]: # (  <picture>)
+
+[//]: # (    <source media="&#40;prefers-color-scheme: dark&#41;" srcset="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true">)
+
+[//]: # (    <img alt="Markandey's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Markandey-Vatsa&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" height="165"/>)
+
+[//]: # (  </picture>)
+
+[//]: # (  <picture>)
+
+[//]: # (    <source media="&#40;prefers-color-scheme: dark&#41;" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true">)
+
+[//]: # (    <img alt="Markandey's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Markandey-Vatsa&layout=compact&langs_count=6&theme=default&hide_border=true" height="165"/>)
+
+[//]: # (  </picture>)
+
+[//]: # (</p>)
 
 <p align="center">
   <picture>
